@@ -1,0 +1,465 @@
+{
+  "clean_ratings": 17,
+  "rejected_ratings": [
+    {
+      "row": {
+        "user_id": "U008",
+        "item_id": "M002",
+        "rating": "9.0",
+        "rated_at": "2026-11-01T17:00:00Z"
+      },
+      "reason": "rating_out_of_range"
+    }
+  ],
+  "global_mean_rating": 4.441,
+  "item_features": [
+    {
+      "item_id": "M001",
+      "title": "The Clockwork Harbor",
+      "item_type": "movie",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "rating_count": 3,
+      "avg_rating": 4.167,
+      "bayesian_avg_rating": 4.338,
+      "positive_rate": 1.0,
+      "is_cold_start": 0
+    },
+    {
+      "item_id": "M002",
+      "title": "Orbit Garden",
+      "item_type": "movie",
+      "genres": [
+        "Sci-Fi",
+        "Drama"
+      ],
+      "rating_count": 2,
+      "avg_rating": 4.75,
+      "bayesian_avg_rating": 4.529,
+      "positive_rate": 1.0,
+      "is_cold_start": 1
+    },
+    {
+      "item_id": "M003",
+      "title": "The Last Cartographer",
+      "item_type": "movie",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating_count": 3,
+      "avg_rating": 4.5,
+      "bayesian_avg_rating": 4.463,
+      "positive_rate": 1.0,
+      "is_cold_start": 0
+    },
+    {
+      "item_id": "M004",
+      "title": "Northern Lights Cafe",
+      "item_type": "movie",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "rating_count": 2,
+      "avg_rating": 4.0,
+      "bayesian_avg_rating": 4.315,
+      "positive_rate": 0.5,
+      "is_cold_start": 1
+    },
+    {
+      "item_id": "B001",
+      "title": "Maps of the Deep",
+      "item_type": "book",
+      "genres": [
+        "Adventure",
+        "Mystery"
+      ],
+      "rating_count": 2,
+      "avg_rating": 4.75,
+      "bayesian_avg_rating": 4.529,
+      "positive_rate": 1.0,
+      "is_cold_start": 1
+    },
+    {
+      "item_id": "B002",
+      "title": "The Quiet Algorithm",
+      "item_type": "book",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "rating_count": 2,
+      "avg_rating": 4.5,
+      "bayesian_avg_rating": 4.458,
+      "positive_rate": 1.0,
+      "is_cold_start": 1
+    },
+    {
+      "item_id": "B003",
+      "title": "A Field Guide to Stars",
+      "item_type": "book",
+      "genres": [
+        "Science",
+        "Adventure"
+      ],
+      "rating_count": 1,
+      "avg_rating": 4.0,
+      "bayesian_avg_rating": 4.368,
+      "positive_rate": 1.0,
+      "is_cold_start": 1
+    },
+    {
+      "item_id": "M005",
+      "title": "Paper Moons",
+      "item_type": "movie",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "rating_count": 2,
+      "avg_rating": 4.75,
+      "bayesian_avg_rating": 4.529,
+      "positive_rate": 1.0,
+      "is_cold_start": 1
+    }
+  ],
+  "user_features": [
+    {
+      "user_id": "U001",
+      "rating_count": 4,
+      "avg_rating_given": 4.125,
+      "positive_rate": 0.75,
+      "top_genres": [
+        "Sci-Fi",
+        "Drama",
+        "Thriller"
+      ],
+      "is_cold_start": 0
+    },
+    {
+      "user_id": "U002",
+      "rating_count": 3,
+      "avg_rating_given": 4.5,
+      "positive_rate": 1.0,
+      "top_genres": [
+        "Adventure",
+        "Mystery",
+        "Drama"
+      ],
+      "is_cold_start": 0
+    },
+    {
+      "user_id": "U003",
+      "rating_count": 3,
+      "avg_rating_given": 4.5,
+      "positive_rate": 1.0,
+      "top_genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Science"
+      ],
+      "is_cold_start": 0
+    },
+    {
+      "user_id": "U004",
+      "rating_count": 2,
+      "avg_rating_given": 4.75,
+      "positive_rate": 1.0,
+      "top_genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "is_cold_start": 1
+    },
+    {
+      "user_id": "U005",
+      "rating_count": 2,
+      "avg_rating_given": 4.0,
+      "positive_rate": 1.0,
+      "top_genres": [
+        "Drama",
+        "Mystery",
+        "Adventure"
+      ],
+      "is_cold_start": 1
+    },
+    {
+      "user_id": "U006",
+      "rating_count": 2,
+      "avg_rating_given": 4.75,
+      "positive_rate": 1.0,
+      "top_genres": [
+        "Adventure",
+        "Mystery",
+        "Fantasy"
+      ],
+      "is_cold_start": 1
+    },
+    {
+      "user_id": "U007",
+      "rating_count": 1,
+      "avg_rating_given": 5.0,
+      "positive_rate": 1.0,
+      "top_genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "is_cold_start": 1
+    }
+  ],
+  "similar_items": [
+    {
+      "item_id": "B001",
+      "similar_item_id": "M003",
+      "co_positive_users": 2,
+      "cosine_similarity": 0.816
+    },
+    {
+      "item_id": "B001",
+      "similar_item_id": "M001",
+      "co_positive_users": 1,
+      "cosine_similarity": 0.408
+    },
+    {
+      "item_id": "B002",
+      "similar_item_id": "M002",
+      "co_positive_users": 2,
+      "cosine_similarity": 1.0
+    },
+    {
+      "item_id": "B002",
+      "similar_item_id": "B003",
+      "co_positive_users": 1,
+      "cosine_similarity": 0.707
+    },
+    {
+      "item_id": "B002",
+      "similar_item_id": "M001",
+      "co_positive_users": 1,
+      "cosine_similarity": 0.408
+    },
+    {
+      "item_id": "B003",
+      "similar_item_id": "B002",
+      "co_positive_users": 1,
+      "cosine_similarity": 0.707
+    },
+    {
+      "item_id": "B003",
+      "similar_item_id": "M002",
+      "co_positive_users": 1,
+      "cosine_similarity": 0.707
+    },
+    {
+      "item_id": "M001",
+      "similar_item_id": "M003",
+      "co_positive_users": 2,
+      "cosine_similarity": 0.667
+    },
+    {
+      "item_id": "M001",
+      "similar_item_id": "B001",
+      "co_positive_users": 1,
+      "cosine_similarity": 0.408
+    },
+    {
+      "item_id": "M001",
+      "similar_item_id": "B002",
+      "co_positive_users": 1,
+      "cosine_similarity": 0.408
+    },
+    {
+      "item_id": "M001",
+      "similar_item_id": "M002",
+      "co_positive_users": 1,
+      "cosine_similarity": 0.408
+    },
+    {
+      "item_id": "M002",
+      "similar_item_id": "B002",
+      "co_positive_users": 2,
+      "cosine_similarity": 1.0
+    },
+    {
+      "item_id": "M002",
+      "similar_item_id": "B003",
+      "co_positive_users": 1,
+      "cosine_similarity": 0.707
+    },
+    {
+      "item_id": "M002",
+      "similar_item_id": "M001",
+      "co_positive_users": 1,
+      "cosine_similarity": 0.408
+    },
+    {
+      "item_id": "M003",
+      "similar_item_id": "B001",
+      "co_positive_users": 2,
+      "cosine_similarity": 0.816
+    },
+    {
+      "item_id": "M003",
+      "similar_item_id": "M001",
+      "co_positive_users": 2,
+      "cosine_similarity": 0.667
+    },
+    {
+      "item_id": "M004",
+      "similar_item_id": "M005",
+      "co_positive_users": 1,
+      "cosine_similarity": 0.707
+    },
+    {
+      "item_id": "M005",
+      "similar_item_id": "M004",
+      "co_positive_users": 1,
+      "cosine_similarity": 0.707
+    }
+  ],
+  "genre_aggregates": [
+    {
+      "genre": "Adventure",
+      "items": 3,
+      "ratings": 6,
+      "avg_rating": 4.5
+    },
+    {
+      "genre": "Comedy",
+      "items": 2,
+      "ratings": 4,
+      "avg_rating": 4.375
+    },
+    {
+      "genre": "Drama",
+      "items": 2,
+      "ratings": 5,
+      "avg_rating": 4.4
+    },
+    {
+      "genre": "Fantasy",
+      "items": 1,
+      "ratings": 3,
+      "avg_rating": 4.5
+    },
+    {
+      "genre": "Mystery",
+      "items": 2,
+      "ratings": 5,
+      "avg_rating": 4.4
+    },
+    {
+      "genre": "Romance",
+      "items": 2,
+      "ratings": 4,
+      "avg_rating": 4.375
+    },
+    {
+      "genre": "Sci-Fi",
+      "items": 2,
+      "ratings": 4,
+      "avg_rating": 4.625
+    },
+    {
+      "genre": "Science",
+      "items": 1,
+      "ratings": 1,
+      "avg_rating": 4.0
+    },
+    {
+      "genre": "Thriller",
+      "items": 1,
+      "ratings": 2,
+      "avg_rating": 4.5
+    }
+  ],
+  "cold_start_items": [
+    {
+      "item_id": "M002",
+      "title": "Orbit Garden",
+      "item_type": "movie",
+      "genres": [
+        "Sci-Fi",
+        "Drama"
+      ],
+      "rating_count": 2,
+      "avg_rating": 4.75,
+      "bayesian_avg_rating": 4.529,
+      "positive_rate": 1.0,
+      "is_cold_start": 1
+    },
+    {
+      "item_id": "M004",
+      "title": "Northern Lights Cafe",
+      "item_type": "movie",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "rating_count": 2,
+      "avg_rating": 4.0,
+      "bayesian_avg_rating": 4.315,
+      "positive_rate": 0.5,
+      "is_cold_start": 1
+    },
+    {
+      "item_id": "B001",
+      "title": "Maps of the Deep",
+      "item_type": "book",
+      "genres": [
+        "Adventure",
+        "Mystery"
+      ],
+      "rating_count": 2,
+      "avg_rating": 4.75,
+      "bayesian_avg_rating": 4.529,
+      "positive_rate": 1.0,
+      "is_cold_start": 1
+    },
+    {
+      "item_id": "B002",
+      "title": "The Quiet Algorithm",
+      "item_type": "book",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "rating_count": 2,
+      "avg_rating": 4.5,
+      "bayesian_avg_rating": 4.458,
+      "positive_rate": 1.0,
+      "is_cold_start": 1
+    },
+    {
+      "item_id": "B003",
+      "title": "A Field Guide to Stars",
+      "item_type": "book",
+      "genres": [
+        "Science",
+        "Adventure"
+      ],
+      "rating_count": 1,
+      "avg_rating": 4.0,
+      "bayesian_avg_rating": 4.368,
+      "positive_rate": 1.0,
+      "is_cold_start": 1
+    },
+    {
+      "item_id": "M005",
+      "title": "Paper Moons",
+      "item_type": "movie",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "rating_count": 2,
+      "avg_rating": 4.75,
+      "bayesian_avg_rating": 4.529,
+      "positive_rate": 1.0,
+      "is_cold_start": 1
+    }
+  ]
+}
